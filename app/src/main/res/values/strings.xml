@@ -1,0 +1,42 @@
+<resources>
+    <!--Muenu activity-->
+    <string name="ActivitySALUDAR">SALUDARAPP</string>
+    <string name="ActivityIMC">IMCAPP</string>
+    <string name="ActivityTODO">TODOAPP</string>
+    <!--Saludar App-->
+    <string name="app_name">AndroidMaster</string>
+    <string name="developer">Developer</string>
+    <string name="escribe_tu_nombre">Escribe tu nombre</string>
+    <string name="suludar">Suludar</string>
+    <!--IMC Activity-->
+    <string name="male">Hombre</string>
+    <string name="female">Mujer</string>
+    <string name="height">Altura</string>
+    <string name="weight">peso</string>
+    <string name="tallness">altura</string>
+    <string name="age">edad</string>
+    <string name="rsHeight_range_slider_description">seleccione su altura </string>
+    <string name="btnSubtractWeight_fab_description">bajar peso</string>
+    <string name="btnAdditionWeight_fab_description">subir peso</string>
+    <string name="btnSubstractionAge_fab_description">bajar edad</string>
+    <string name="btnAdditionAge_fab_description">subir edad</string>
+    <string name="btnCalculator">calcular</string>
+    <string name="result">tu indice es</string>
+    <string name="btnReCalculate">re-calcular</string>
+    <string name="error">Error</string>
+    <string name="resultado_peso_bajo">bajo peso</string>
+    <string name="descripcion_peso_bajo">estas por debajo de tu peso ideal</string>
+    <string name="resultado_peso_normal">peso ideal</string>
+    <string name="descipcion_peso_normal">estas en un peso ideal para tu cuerpo</string>
+    <string name="resultado_sobrepeso">sobrepeso</string>
+    <string name="descripcion_sobrepeso">estas por encima de tu peso ideal</string>
+    <string name="resultado_obesidad">obesidad</string>
+    <string name="descripcion_obesidad">estas muy por encima de tu peso ideal</string>
+
+    <!--TODO App-->
+    <string name="Todo_Title">registros de tus quehaceres</string>
+    <string name="Todo_category">categorias:</string>
+    <string name="Todo_Task">Tareas</string>
+
+
+</resources>
